@@ -1,0 +1,81 @@
+1. Que es html y para que sirve?
+HTML (HyperText Markup Language) es el lenguaje que se usa para crear la estructura de una página web.
+Sirve para decir: “esto es un título”, “esto es un párrafo”, “esto es una imagen”, “esto es un botón”, etc.
+Piensa en HTML como el esqueleto de la página.
+
+2. Cual es la diferencia entre html, css y javascript
+HTML → estructura (qué cosas hay)
+CSS → diseño (cómo se ven)
+JavaScript → comportamiento (qué hacen)
+
+3. Porque html no es un lenguaje de programación
+Porque no tiene lógica:
+No usa condiciones (if)
+No usa ciclos (for, while)
+No hace cálculos
+No toma decisiones
+HTML solo marca contenido, no ejecuta acciones.
+Por eso es un lenguaje de marcado, no de programación.
+
+4. Cual es la estructura básica de html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Mi página</title>
+  </head>
+  <body>
+    <h1>Hola mundo</h1>
+  </body>
+</html>
+
+<!DOCTYPE html> → dice que es HTML5
+<html> → todo el documento
+<head> → info interna
+<body> → lo que se ve
+
+5. Que es una etiqueta en html, especifica cual es la etiqueta de cierra y apertura y cual es el contenido
+Es una instrucción que le dice al navegador qué tipo de contenido es algo.
+Ejemplo:
+<p>Hola</p>
+
+Etiqueta de apertura: <p>
+Contenido: Hola
+Etiqueta de cierre: </p>
+
+Estructura:
+<etiqueta> contenido </etiqueta>
+
+6. Que es un atributo en html y para que sirve?
+Un atributo da información extra a una etiqueta.
+
+Sirve para:
+cambiar estilo
+identificar elementos
+agregar enlaces
+modificar comportamiento
+Ejemplo:
+<a href="https://google.com">Ir a Google</a>
+href es un atributo.
+
+7. Que es el atributo class
+Se usa para agrupar elementos y aplicarles estilos o lógica.
+Ejemplo:
+<p class="texto">Hola</p>
+Muchos elementos pueden tener la misma class.
+
+8. Que es el atributo ID
+Sirve para identificar un solo elemento único.
+Ejemplo:
+<div id="menu"></div>
+Regla importante:
+Un id no se repite.
+
+9. Como se escribe un atributo, con un ejemplo y escritura y estructura
+Estructura:
+<etiqueta atributo="valor x">
+
+Ejemplo:
+<img src="foto.jpg" alt="Mi foto">
+src = atributo
+"foto.jpg" = valor
+alt = otro atributo
